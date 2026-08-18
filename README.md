@@ -269,7 +269,7 @@ Features pending cloud infrastructure:
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=outsourc-e/clawsuite&type=date&logscale&legend=top-left)](https://www.star-history.com/#outsourc-e/clawsuite&type=date&logscale&legend=top-left)
+[![Star History Chart](https://star-history.dera.page/svg?repos=outsourc-e/clawsuite&type=date&logscale&legend=top-left)](https://star-history.dera.page/#outsourc-e/clawsuite&type=date&logscale&legend=top-left)
 
 ---
 
